@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuyStation</title>
+<link rel="icon" href="planet.svg">
+<link rel="stylesheet" href="style.css">
+<body>
+<canvas aria-hidden="true"></canvas>
+<header><img width="44" src="planet.svg" alt="">DuyStation
+<time></time>
+<button id="manage" aria-label="Manage apps" title="Manage apps"><svg viewBox="0 0 24 24"><path d="M3 6h6m4 0h8M3 18h10m4 0h4M3 12h2m4 0h12"/><circle cx="11" cy="6" r="2"/><circle cx="7" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></svg></button>
+</header>
+<main><nav aria-label="Apps"></nav></main>
+<footer><div aria-label="Wallpaper" role="group">
+<button aria-label="Previous wallpaper">‹</button><span></span><span></span><span></span><button aria-label="Next wallpaper">›</button>
+</div></footer>
+<dialog><form>
+<button type="button" id="close" aria-label="Close">×</button>
+<h2></h2>
+<section id="list"></section>
+<section id="fields">
+<label>Name<input required maxlength="28" name="appName" placeholder="My project"></label>
+<label>Website URL<input required type="url" name="address" placeholder="https://example.com"></label>
+<p>Changes apply only in this browser.</p>
+<div class="actions"><button id="remove" type="button">Remove</button><button class="primary">Save</button></div>
+</section>
+</form></dialog>
+<script src="wallpaper.js"></script>
+<script src="apps.js"></script>
+<script src="launcher.js"></script>
+</body></html>
